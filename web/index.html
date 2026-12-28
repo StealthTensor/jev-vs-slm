@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jev vs SLMs</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:,">
+</head>
+<body>
+  <div class="page">
+    <header class="bar">
+      <h1>Jev vs SLMs</h1>
+      <div class="tabs" role="group" aria-label="Mode">
+        <button type="button" data-mode="replay" aria-pressed="true">Saved games</button>
+        <button type="button" data-mode="watch" aria-pressed="false">Live match</button>
+        <button type="button" data-mode="play" aria-pressed="false">Play Jev</button>
+      </div>
+      <select id="choice" aria-label="Game or opponent"></select>
+      <button type="button" class="go" id="go">Start</button>
+    </header>
+
+    <main class="stage">
+      <section class="side" id="left" aria-label="Jev">
+        <h2 class="name">Jev</h2>
+        <p class="about">Doesn’t write. It only gives each move a percentage.</p>
+        <ol class="options"></ol>
+        <div class="numbers"></div>
+      </section>
+
+      <div class="middle">
+        <div class="board" id="board"></div>
+        <div class="balance" id="balance" hidden><span>Jev</span><div class="line"><i></i></div><span id="balance-name"></span></div>
+      </div>
+
+      <section class="side" id="right" aria-label="Opponent">
+        <h2 class="name"></h2>
+        <p class="about"></p>
+        <p class="speech"></p>
+        <p class="foul"></p>
+        <div class="numbers"></div>
+      </section>
+    </main>
+    <p class="status" id="status" role="status"></p>
+  </div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

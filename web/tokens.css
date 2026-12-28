@@ -1,0 +1,25 @@
+/* Cold, dark, one blue. Same family as stealthtensor.vercel.app. */
+:root {
+  --night: #05070c;
+  --deep: #0a0e15;
+  --rule: #1f2630;
+  --frame: #3a434f;
+  --quiet: #a2acb9;
+  --ink: #f2f4f7;
+  --accent: #5cc8ff;
+  --accent-deep: #0b6fa8;
+  --alarm: #ff5a4d;
+  --alarm-ink: #1c0301;
+  --square-light: #cdd9e5;
+  --square-dark: #5f7890;
+  --square-dot: #4a6178;
+  --display: "Instrument Sans", system-ui, sans-serif;
+  --mono: "Departure Mono", ui-monospace, monospace;
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+}

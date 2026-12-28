@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.coverage
+
+# drafts of the film; the final one is linked from the README
+clips/
+*.log
+.env*
+keys.env

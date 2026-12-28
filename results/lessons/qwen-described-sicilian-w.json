@@ -1,0 +1,22 @@
+{
+ "fen": "rnbqkb1r/pp2pppp/3p1n2/1B6/3NP3/8/PPP2PPP/RNBQK2R b KQkq - 2 5",
+ "played": "Qd7",
+ "uci": "d8d7",
+ "told": "queen from d8 to d7",
+ "added": "the opponent can then win your queen on d7",
+ "instead": "Bd7",
+ "insteadUci": "c8d7",
+ "insteadPiece": "bishop",
+ "piece": "queen",
+ "askedPlain": [
+  "Qd7",
+  "Qd7",
+  "Qd7"
+ ],
+ "askedWarned": [
+  "Bd7",
+  "Bd7",
+  "Bd7"
+ ],
+ "isSteady": true
+}

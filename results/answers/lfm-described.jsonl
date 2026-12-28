@@ -1,0 +1,200 @@
+{"position": 0, "question": "0e296b4ee0794608", "san": "Nh3", "ms": 794, "p": null, "illegal": "", "rambled": "From the position, White has many options. The most aggressi", "read": 1588, "wrote": 15}
+{"position": 1, "question": "124c5649da3a04b6", "san": "Nd4", "ms": 345, "p": null, "illegal": "Na3", "rambled": "", "read": 1402, "wrote": 14}
+{"position": 2, "question": "d25793925d3cb0a1", "san": "Qd6", "ms": 171, "p": null, "illegal": "", "rambled": "", "read": 685, "wrote": 3}
+{"position": 3, "question": "3b86a10ac768b180", "san": "Rb1", "ms": 389, "p": null, "illegal": "", "rambled": "From the position and recent moves (Black played ...Nf7", "read": 1354, "wrote": 15}
+{"position": 4, "question": "2e416091cf88f4ca", "san": "Bg8", "ms": 210, "p": null, "illegal": "", "rambled": "", "read": 521, "wrote": 3}
+{"position": 5, "question": "53f4ee4d5eaf32c7", "san": "Bxf3", "ms": 206, "p": null, "illegal": "", "rambled": "", "read": 816, "wrote": 4}
+{"position": 6, "question": "6e55010fbfd15453", "san": "Bxf3", "ms": 185, "p": null, "illegal": "", "rambled": "", "read": 792, "wrote": 4}
+{"position": 7, "question": "2d9e3c6a5160a2ba", "san": "Bg5", "ms": 351, "p": null, "illegal": "", "rambled": "From the position, White has several options. The most aggre", "read": 1624, "wrote": 15}
+{"position": 8, "question": "3b42333d7407ca5b", "san": "Qxf2+", "ms": 424, "p": null, "illegal": "Qxd3+", "rambled": "", "read": 1546, "wrote": 17}
+{"position": 9, "question": "2483accca436c894", "san": "Bd8", "ms": 177, "p": null, "illegal": "", "rambled": "", "read": 654, "wrote": 3}
+{"position": 10, "question": "ed77fd198a465453", "san": "Rb8", "ms": 395, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1372, "wrote": 15}
+{"position": 11, "question": "863655b34bede36f", "san": "Nd8", "ms": 184, "p": null, "illegal": "", "rambled": "", "read": 737, "wrote": 3}
+{"position": 12, "question": "8afec800cf10c26a", "san": "Kf8", "ms": 407, "p": null, "illegal": "", "rambled": "From the position and recent moves (Ng4 Bg2", "read": 1532, "wrote": 15}
+{"position": 13, "question": "550dc3191270ffe6", "san": "f8=Q+", "ms": 262, "p": null, "illegal": "", "rambled": "", "read": 688, "wrote": 12}
+{"position": 14, "question": "b54b54b74e82f623", "san": "Ng5", "ms": 305, "p": null, "illegal": "Na5", "rambled": "", "read": 1400, "wrote": 14}
+{"position": 15, "question": "ea6e0cbcd2f6b9c3", "san": "Ng5", "ms": 166, "p": null, "illegal": "", "rambled": "", "read": 702, "wrote": 3}
+{"position": 16, "question": "c95e35d42b535d8a", "san": "Qd6", "ms": 400, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1412, "wrote": 15}
+{"position": 17, "question": "ddfe170014ff73cf", "san": "Nd4", "ms": 508, "p": null, "illegal": "", "rambled": "From the position, White has a knight on h3 and", "read": 1616, "wrote": 15}
+{"position": 18, "question": "248f22e2a59b82a2", "san": "Nf6", "ms": 204, "p": null, "illegal": "", "rambled": "", "read": 704, "wrote": 3}
+{"position": 19, "question": "778e58ab7910d6bf", "san": "Nd6+", "ms": 261, "p": null, "illegal": "", "rambled": "", "read": 710, "wrote": 12}
+{"position": 20, "question": "0de1416d86c05866", "san": "Nf6+", "ms": 254, "p": null, "illegal": "", "rambled": "", "read": 731, "wrote": 12}
+{"position": 21, "question": "8adf7c63dfb09a0b", "san": "Nb4", "ms": 186, "p": null, "illegal": "", "rambled": "", "read": 704, "wrote": 3}
+{"position": 22, "question": "37440888381cb8d9", "san": "O-O", "ms": 182, "p": null, "illegal": "", "rambled": "", "read": 697, "wrote": 3}
+{"position": 23, "question": "c32ed8acdd5ca78f", "san": "Nd2", "ms": 196, "p": null, "illegal": "", "rambled": "", "read": 738, "wrote": 3}
+{"position": 24, "question": "a8113c3d8878701b", "san": "Rf8", "ms": 189, "p": null, "illegal": "", "rambled": "", "read": 741, "wrote": 3}
+{"position": 25, "question": "f585e2ae3bff7a67", "san": "Rf8", "ms": 199, "p": null, "illegal": "", "rambled": "", "read": 739, "wrote": 3}
+{"position": 26, "question": "9ba9d791d1159920", "san": "Bxe4", "ms": 211, "p": null, "illegal": "", "rambled": "", "read": 667, "wrote": 4}
+{"position": 27, "question": "c970f3fa585f8347", "san": "Rg8", "ms": 428, "p": null, "illegal": "", "rambled": "From the position and recent moves (... Ng6 hxg", "read": 1690, "wrote": 15}
+{"position": 28, "question": "051e7f2dd0e96089", "san": "Ng5", "ms": 182, "p": null, "illegal": "", "rambled": "", "read": 614, "wrote": 3}
+{"position": 29, "question": "8b15a3d19cb1538b", "san": "Nd7", "ms": 181, "p": null, "illegal": "", "rambled": "", "read": 699, "wrote": 3}
+{"position": 30, "question": "04a4e2724aa98be7", "san": "Bd6", "ms": 165, "p": null, "illegal": "", "rambled": "", "read": 488, "wrote": 3}
+{"position": 31, "question": "be544e138bce48ce", "san": "Nxf7", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 738, "wrote": 4}
+{"position": 32, "question": "183ab56732f4be03", "san": "Nd4", "ms": 221, "p": null, "illegal": "", "rambled": "", "read": 742, "wrote": 3}
+{"position": 33, "question": "4bac62c80d78fb57", "san": "Nd5", "ms": 213, "p": null, "illegal": "", "rambled": "", "read": 762, "wrote": 3}
+{"position": 34, "question": "c4fcb6dd976dc2bf", "san": "Nf3+", "ms": 391, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1584, "wrote": 16}
+{"position": 35, "question": "f62a4abb12f091c5", "san": "Nd7", "ms": 239, "p": null, "illegal": "Kd7", "rambled": "", "read": 854, "wrote": 12}
+{"position": 36, "question": "1e55184ba9dfdfac", "san": "Nf6", "ms": 150, "p": null, "illegal": "", "rambled": "", "read": 612, "wrote": 3}
+{"position": 37, "question": "e3b4aa6acac726c4", "san": "Qf8", "ms": 379, "p": null, "illegal": "", "rambled": "From the position and recent moves (... Ba3 Kf", "read": 1660, "wrote": 16}
+{"position": 38, "question": "d8a77a66f6f03774", "san": "Qxd4+", "ms": 173, "p": null, "illegal": "", "rambled": "", "read": 760, "wrote": 5}
+{"position": 39, "question": "a9fd62eb42ed01bc", "san": "Ng5", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 774, "wrote": 3}
+{"position": 40, "question": "625bfd0e49044949", "san": "Ne7", "ms": 208, "p": null, "illegal": "", "rambled": "", "read": 704, "wrote": 3}
+{"position": 41, "question": "eb0e3d2ca784dc82", "san": "Nxe6", "ms": 383, "p": null, "illegal": "Nxd4", "rambled": "", "read": 1644, "wrote": 16}
+{"position": 42, "question": "5c6dbfde296e2fbc", "san": "Ne7", "ms": 177, "p": null, "illegal": "", "rambled": "", "read": 706, "wrote": 3}
+{"position": 43, "question": "17b7ae2793e139d4", "san": "Qh6", "ms": 426, "p": null, "illegal": "", "rambled": "From the position, White has queen on h5, black", "read": 1682, "wrote": 16}
+{"position": 44, "question": "e1c507f458d3bc91", "san": "Nd7", "ms": 199, "p": null, "illegal": "", "rambled": "", "read": 761, "wrote": 3}
+{"position": 45, "question": "93422fcb5ca6afdd", "san": "Kg8", "ms": 271, "p": null, "illegal": "", "rambled": "", "read": 870, "wrote": 12}
+{"position": 46, "question": "2b3ebabc6c4b9bc8", "san": "Kg8", "ms": 236, "p": null, "illegal": "", "rambled": "", "read": 748, "wrote": 10}
+{"position": 47, "question": "3b64b0918f680bcc", "san": "Nc6", "ms": 211, "p": null, "illegal": "", "rambled": "", "read": 713, "wrote": 3}
+{"position": 48, "question": "997122120437cecd", "san": "Bxg3", "ms": 220, "p": null, "illegal": "", "rambled": "", "read": 828, "wrote": 4}
+{"position": 49, "question": "faf60ab41c53ef8c", "san": "Qh6", "ms": 200, "p": null, "illegal": "", "rambled": "", "read": 663, "wrote": 4}
+{"position": 50, "question": "58b6cfa54109cd98", "san": "Kd7", "ms": 193, "p": null, "illegal": "", "rambled": "", "read": 710, "wrote": 3}
+{"position": 51, "question": "3eeba3deb87f8a1e", "san": "Nc6", "ms": 169, "p": null, "illegal": "", "rambled": "", "read": 739, "wrote": 3}
+{"position": 52, "question": "5b4206b303b40725", "san": "Nc5", "ms": 188, "p": null, "illegal": "", "rambled": "", "read": 648, "wrote": 3}
+{"position": 53, "question": "eb021101ec03338b", "san": "Nd7", "ms": 173, "p": null, "illegal": "", "rambled": "", "read": 812, "wrote": 3}
+{"position": 54, "question": "3bce42f8f7e0da76", "san": "Kd8", "ms": 146, "p": null, "illegal": "", "rambled": "", "read": 412, "wrote": 3}
+{"position": 55, "question": "5a927fe89af1437b", "san": "Rb1", "ms": 196, "p": null, "illegal": "", "rambled": "", "read": 732, "wrote": 3}
+{"position": 56, "question": "240182012e7d37a6", "san": "cxb5", "ms": 182, "p": null, "illegal": "", "rambled": "", "read": 647, "wrote": 4}
+{"position": 57, "question": "028c0f1296c93b76", "san": "Qd6", "ms": 374, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1644, "wrote": 15}
+{"position": 58, "question": "e870dcdd1bd71cdf", "san": "Bf3", "ms": 210, "p": null, "illegal": "", "rambled": "", "read": 765, "wrote": 3}
+{"position": 59, "question": "8c0dbb7ebb63222b", "san": "Ne7", "ms": 186, "p": null, "illegal": "", "rambled": "", "read": 760, "wrote": 3}
+{"position": 60, "question": "ba6bbcfeeb47a59e", "san": "Nc6", "ms": 172, "p": null, "illegal": "", "rambled": "", "read": 626, "wrote": 3}
+{"position": 61, "question": "25f03d63d08c6aa5", "san": "Nc6", "ms": 181, "p": null, "illegal": "", "rambled": "", "read": 606, "wrote": 3}
+{"position": 62, "question": "24e5b0f238e0c50b", "san": "Rb8", "ms": 163, "p": null, "illegal": "", "rambled": "", "read": 731, "wrote": 3}
+{"position": 63, "question": "9d30b51c135417a7", "san": "Nf6", "ms": 177, "p": null, "illegal": "", "rambled": "", "read": 672, "wrote": 3}
+{"position": 64, "question": "2eb1a2f4e9d0fc48", "san": "Nh6", "ms": 403, "p": null, "illegal": "", "rambled": "", "read": 700, "wrote": 12}
+{"position": 65, "question": "3fe863152813afd2", "san": "Nxd7", "ms": 399, "p": null, "illegal": "", "rambled": "", "read": 760, "wrote": 4}
+{"position": 66, "question": "8afa5ceac94b1195", "san": "O-O", "ms": 191, "p": null, "illegal": "", "rambled": "", "read": 719, "wrote": 3}
+{"position": 67, "question": "693982e15490b54d", "san": "Nh6", "ms": 234, "p": null, "illegal": "", "rambled": "", "read": 713, "wrote": 12}
+{"position": 68, "question": "6d1b10fc0029384c", "san": "Nd6", "ms": 182, "p": null, "illegal": "", "rambled": "", "read": 760, "wrote": 3}
+{"position": 69, "question": "641c9e475a19bb9b", "san": "Qd8", "ms": 440, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and White has", "read": 1690, "wrote": 15}
+{"position": 70, "question": "96b2246b4aea28b0", "san": "Ng5", "ms": 378, "p": null, "illegal": "Na5", "rambled": "", "read": 1348, "wrote": 14}
+{"position": 71, "question": "c13ee222dcb32c1b", "san": "Qg6+", "ms": 248, "p": null, "illegal": "", "rambled": "", "read": 740, "wrote": 12}
+{"position": 72, "question": "04bee00c92b2455c", "san": "Nd8", "ms": 332, "p": null, "illegal": "Nd6", "rambled": "", "read": 1526, "wrote": 15}
+{"position": 73, "question": "233530edc54d255f", "san": "Rb8+", "ms": 227, "p": null, "illegal": "", "rambled": "", "read": 616, "wrote": 12}
+{"position": 74, "question": "9443d70c86fb11d3", "san": "Rb8+", "ms": 204, "p": null, "illegal": "", "rambled": "", "read": 613, "wrote": 12}
+{"position": 75, "question": "2e0a91fb49f8e89c", "san": "Nb4", "ms": 190, "p": null, "illegal": "", "rambled": "", "read": 711, "wrote": 3}
+{"position": 76, "question": "327c568fa439a6fe", "san": "Be7", "ms": 158, "p": null, "illegal": "", "rambled": "", "read": 740, "wrote": 3}
+{"position": 77, "question": "2d8e87a4a76809bd", "san": "Bxh3", "ms": 160, "p": null, "illegal": "", "rambled": "", "read": 629, "wrote": 4}
+{"position": 78, "question": "adf787ea38f28ad3", "san": "Kd2", "ms": 140, "p": null, "illegal": "", "rambled": "", "read": 370, "wrote": 3}
+{"position": 79, "question": "f0bde6c58dbfc005", "san": "Nf6", "ms": 204, "p": null, "illegal": "", "rambled": "", "read": 769, "wrote": 3}
+{"position": 80, "question": "5c0e28f8d190f1a2", "san": "Nf6", "ms": 160, "p": null, "illegal": "", "rambled": "", "read": 699, "wrote": 3}
+{"position": 81, "question": "aeb88ef99f2aa2e6", "san": "Rf1", "ms": 141, "p": null, "illegal": "", "rambled": "", "read": 518, "wrote": 3}
+{"position": 82, "question": "d9faf472624e75af", "san": "Nc6", "ms": 175, "p": null, "illegal": "", "rambled": "", "read": 666, "wrote": 3}
+{"position": 83, "question": "214218d0db4dc8ec", "san": "Ng5", "ms": 191, "p": null, "illegal": "", "rambled": "", "read": 691, "wrote": 3}
+{"position": 84, "question": "404557c26c9e17a3", "san": "Bd6", "ms": 364, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 1468, "wrote": 15}
+{"position": 85, "question": "426c1751eff9c125", "san": "dxc4", "ms": 166, "p": null, "illegal": "", "rambled": "", "read": 678, "wrote": 4}
+{"position": 86, "question": "fdadd62d7ec998e1", "san": "Qd6", "ms": 169, "p": null, "illegal": "", "rambled": "", "read": 733, "wrote": 3}
+{"position": 87, "question": "0158d1b407b7296a", "san": "Qd6", "ms": 166, "p": null, "illegal": "", "rambled": "", "read": 684, "wrote": 3}
+{"position": 88, "question": "db073b0a08b50475", "san": "Kxf3", "ms": 301, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 856, "wrote": 16}
+{"position": 89, "question": "cff1b3a72516a07b", "san": "b5", "ms": 356, "p": null, "illegal": "", "rambled": "From the position, White has bishop on g5 and knight", "read": 1570, "wrote": 15}
+{"position": 90, "question": "692dc45606dc879c", "san": "exd5", "ms": 161, "p": null, "illegal": "", "rambled": "", "read": 700, "wrote": 4}
+{"position": 91, "question": "4416d95485232da3", "san": "Nd7", "ms": 181, "p": null, "illegal": "", "rambled": "", "read": 543, "wrote": 3}
+{"position": 92, "question": "d206b6b92c4f2b0f", "san": "Ng5", "ms": 183, "p": null, "illegal": "", "rambled": "", "read": 777, "wrote": 3}
+{"position": 93, "question": "a971e60ce6342a45", "san": "Nd7", "ms": 183, "p": null, "illegal": "", "rambled": "", "read": 704, "wrote": 3}
+{"position": 94, "question": "6fd31ea0e4141f85", "san": "Be7", "ms": 178, "p": null, "illegal": "", "rambled": "", "read": 709, "wrote": 3}
+{"position": 95, "question": "bdfd36391ee39e37", "san": "Qe7+", "ms": 360, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has several", "read": 1548, "wrote": 17}
+{"position": 96, "question": "bc83f306bb7afe3b", "san": "Nc6", "ms": 190, "p": null, "illegal": "", "rambled": "", "read": 819, "wrote": 3}
+{"position": 97, "question": "5fa7dfc329b362a7", "san": "Qd8", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 689, "wrote": 3}
+{"position": 98, "question": "5b502308b2f8724e", "san": "Rb7", "ms": 176, "p": null, "illegal": "", "rambled": "", "read": 673, "wrote": 3}
+{"position": 99, "question": "35054fac3fd14ab4", "san": "Nd5", "ms": 167, "p": null, "illegal": "", "rambled": "", "read": 729, "wrote": 3}
+{"position": 100, "question": "a4ac4407ec3692c9", "san": "Qd7+", "ms": 458, "p": null, "illegal": "", "rambled": "From the position, White has many options but the most aggre", "read": 1828, "wrote": 16}
+{"position": 101, "question": "c1b39fd91f41555d", "san": "Nf7", "ms": 376, "p": null, "illegal": "Rxd3", "rambled": "", "read": 1138, "wrote": 15}
+{"position": 102, "question": "8494634054545545", "san": "Ng5", "ms": 186, "p": null, "illegal": "", "rambled": "", "read": 670, "wrote": 3}
+{"position": 103, "question": "da47ab4698f0aea7", "san": "Nf6", "ms": 195, "p": null, "illegal": "", "rambled": "", "read": 693, "wrote": 3}
+{"position": 104, "question": "7587011e16fe98a0", "san": "Bxe7", "ms": 397, "p": null, "illegal": "", "rambled": "From the position, White has a bishop on g5 and", "read": 1602, "wrote": 16}
+{"position": 105, "question": "dfbc2bb5e54468a6", "san": "Qd7", "ms": 171, "p": null, "illegal": "", "rambled": "", "read": 747, "wrote": 3}
+{"position": 106, "question": "905f59497a069c2a", "san": "Ne5", "ms": 346, "p": null, "illegal": "", "rambled": "From the position, White has a bishop on g5 and", "read": 1600, "wrote": 15}
+{"position": 107, "question": "f672f8733bb219ac", "san": "Qb4+", "ms": 248, "p": null, "illegal": "", "rambled": "", "read": 721, "wrote": 12}
+{"position": 108, "question": "9875154bc6045775", "san": "Nxf7", "ms": 347, "p": null, "illegal": "", "rambled": "From the position, White has several options. The most aggre", "read": 1576, "wrote": 16}
+{"position": 109, "question": "4bfb4ab23377648f", "san": "Nh5", "ms": 228, "p": null, "illegal": "", "rambled": "", "read": 649, "wrote": 12}
+{"position": 110, "question": "fad39c86c2883000", "san": "Rxc8+", "ms": 211, "p": null, "illegal": "", "rambled": "", "read": 598, "wrote": 12}
+{"position": 111, "question": "32bc352ccec9efea", "san": "Nf6", "ms": 162, "p": null, "illegal": "", "rambled": "", "read": 673, "wrote": 3}
+{"position": 112, "question": "f3936feb1bc20b7b", "san": "Nd5", "ms": 200, "p": null, "illegal": "", "rambled": "", "read": 793, "wrote": 3}
+{"position": 113, "question": "d6c9a7fe0d1cf51d", "san": "O-O", "ms": 173, "p": null, "illegal": "", "rambled": "", "read": 732, "wrote": 3}
+{"position": 114, "question": "45b1cecb542dca93", "san": "Nd7", "ms": 306, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1604, "wrote": 15}
+{"position": 115, "question": "b8efa5b0c58f2700", "san": "Nd4", "ms": 159, "p": null, "illegal": "", "rambled": "", "read": 652, "wrote": 3}
+{"position": 116, "question": "f4e6447f8fe56a14", "san": "Nc6", "ms": 172, "p": null, "illegal": "", "rambled": "", "read": 727, "wrote": 3}
+{"position": 117, "question": "fdea1d97257f2eb9", "san": "Kd8", "ms": 155, "p": null, "illegal": "", "rambled": "", "read": 742, "wrote": 3}
+{"position": 118, "question": "e781d8a93a385391", "san": "Qf5", "ms": 185, "p": null, "illegal": "", "rambled": "", "read": 783, "wrote": 4}
+{"position": 119, "question": "7adb1b8dd5fa128d", "san": "Qxh6+", "ms": 231, "p": null, "illegal": "", "rambled": "", "read": 759, "wrote": 12}
+{"position": 120, "question": "ee86ef5842d6a558", "san": "Ng6", "ms": 173, "p": null, "illegal": "", "rambled": "", "read": 849, "wrote": 3}
+{"position": 121, "question": "71463914da1d9bfd", "san": "O-O", "ms": 172, "p": null, "illegal": "", "rambled": "", "read": 761, "wrote": 3}
+{"position": 122, "question": "4ce43a734915bc13", "san": "Nxd4", "ms": 163, "p": null, "illegal": "", "rambled": "", "read": 770, "wrote": 4}
+{"position": 123, "question": "f9ea49b861928090", "san": "Qxd8+", "ms": 398, "p": null, "illegal": "", "rambled": "From the position, White is not in check and Black has", "read": 1762, "wrote": 17}
+{"position": 124, "question": "7f04c3224403da89", "san": "Qxa7", "ms": 161, "p": null, "illegal": "", "rambled": "", "read": 734, "wrote": 4}
+{"position": 125, "question": "ec1c3d91617ae6b8", "san": "Qe7", "ms": 373, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1584, "wrote": 16}
+{"position": 126, "question": "ac462833c7f87ba6", "san": "Nd5", "ms": 181, "p": null, "illegal": "", "rambled": "", "read": 761, "wrote": 3}
+{"position": 127, "question": "44b68df491578bad", "san": "Bg5", "ms": 325, "p": null, "illegal": "Bgg5", "rambled": "", "read": 1438, "wrote": 15}
+{"position": 128, "question": "276a7ead139bde42", "san": "Rf8", "ms": 200, "p": null, "illegal": "", "rambled": "", "read": 697, "wrote": 3}
+{"position": 129, "question": "e58456e24269c2d6", "san": "Rxe7+", "ms": 741, "p": null, "illegal": "Rxd7+", "rambled": "", "read": 1542, "wrote": 17}
+{"position": 130, "question": "baf4144a6186b18d", "san": "Bxf1+", "ms": 239, "p": null, "illegal": "", "rambled": "", "read": 705, "wrote": 5}
+{"position": 131, "question": "0de0dd80f558f522", "san": "Bxe3", "ms": 429, "p": null, "illegal": "", "rambled": "From the position, White has a knight on f3 and", "read": 1524, "wrote": 16}
+{"position": 132, "question": "a5fc372a629bd64b", "san": "Kd7", "ms": 270, "p": null, "illegal": "", "rambled": "", "read": 679, "wrote": 11}
+{"position": 133, "question": "941047bf00eb4b7a", "san": "Nd7", "ms": 309, "p": null, "illegal": "", "rambled": "", "read": 707, "wrote": 3}
+{"position": 134, "question": "b535afad0141a2cd", "san": "Nxd5", "ms": 162, "p": null, "illegal": "", "rambled": "", "read": 685, "wrote": 4}
+{"position": 135, "question": "b3d3645269278555", "san": "Qxe6+", "ms": 533, "p": null, "illegal": "", "rambled": "From the position, White has a queen on f7 and", "read": 1722, "wrote": 17}
+{"position": 136, "question": "8778089d6c879e26", "san": "Qd8", "ms": 250, "p": null, "illegal": "", "rambled": "", "read": 725, "wrote": 3}
+{"position": 137, "question": "7d66c5b2431eb36e", "san": "cxb7+", "ms": 329, "p": null, "illegal": "", "rambled": "", "read": 832, "wrote": 12}
+{"position": 138, "question": "cf33cdaa0c5ba643", "san": "Qf6", "ms": 447, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1586, "wrote": 16}
+{"position": 139, "question": "fe4ce7b1e196f20f", "san": "Qxf7+", "ms": 448, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White. The", "read": 1808, "wrote": 17}
+{"position": 140, "question": "72cd9a6217bac811", "san": "Rd2", "ms": 397, "p": null, "illegal": "Rxf7", "rambled": "", "read": 1448, "wrote": 16}
+{"position": 141, "question": "baa530a9ac0b05cc", "san": "Rg8", "ms": 451, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1562, "wrote": 15}
+{"position": 142, "question": "9ce53a7a85c0eb84", "san": "Rb8", "ms": 460, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1528, "wrote": 15}
+{"position": 143, "question": "88b37eda71b44f4c", "san": "Na6", "ms": 158, "p": null, "illegal": "", "rambled": "", "read": 762, "wrote": 3}
+{"position": 144, "question": "f31cf1e040dbd966", "san": "Nd6+", "ms": 460, "p": null, "illegal": "", "rambled": "From the position, White has a knight on e4 and", "read": 1610, "wrote": 16}
+{"position": 145, "question": "e8c77b3efe643893", "san": "Nf6", "ms": 216, "p": null, "illegal": "", "rambled": "", "read": 624, "wrote": 3}
+{"position": 146, "question": "2c33cdbd759689c1", "san": "Nd5", "ms": 175, "p": null, "illegal": "", "rambled": "", "read": 670, "wrote": 3}
+{"position": 147, "question": "da14f9e621e3bf7d", "san": "Nd5", "ms": 357, "p": null, "illegal": "Nxd6", "rambled": "", "read": 1304, "wrote": 16}
+{"position": 148, "question": "00cc1d7124a73584", "san": "Rb8", "ms": 269, "p": null, "illegal": "", "rambled": "", "read": 651, "wrote": 11}
+{"position": 149, "question": "154868306ee50eb6", "san": "Rb8", "ms": 351, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1328, "wrote": 15}
+{"position": 150, "question": "23e781a588f1dd8a", "san": "Nf5", "ms": 436, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1588, "wrote": 15}
+{"position": 151, "question": "335efd9d2242024c", "san": "Rxa6", "ms": 361, "p": null, "illegal": "Rxd5", "rambled": "", "read": 1486, "wrote": 8}
+{"position": 152, "question": "4c8dc4a25a9c0d13", "san": "e5", "ms": 374, "p": null, "illegal": "", "rambled": "From the position, White has a bishop on b5 and", "read": 1418, "wrote": 15}
+{"position": 153, "question": "2492613358f671cc", "san": "Nge7", "ms": 509, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has several", "read": 1598, "wrote": 16}
+{"position": 154, "question": "05a145f466d3a7f8", "san": "Nd8", "ms": 180, "p": null, "illegal": "", "rambled": "", "read": 792, "wrote": 3}
+{"position": 155, "question": "fe17aa913a5787ce", "san": "Qe7+", "ms": 302, "p": null, "illegal": "", "rambled": "", "read": 861, "wrote": 12}
+{"position": 156, "question": "e652cae8371dc047", "san": "Qxd1", "ms": 487, "p": null, "illegal": "", "rambled": "From the position and recent moves (Black played ...Qxc", "read": 1624, "wrote": 16}
+{"position": 157, "question": "8af8a446805aafde", "san": "Nd7", "ms": 175, "p": null, "illegal": "", "rambled": "", "read": 742, "wrote": 3}
+{"position": 158, "question": "30f7b7e08bc3bfcf", "san": "Qd7+", "ms": 340, "p": null, "illegal": "", "rambled": "", "read": 787, "wrote": 12}
+{"position": 159, "question": "c9a82e51204db72e", "san": "Bxh6", "ms": 221, "p": null, "illegal": "", "rambled": "", "read": 740, "wrote": 4}
+{"position": 160, "question": "5b07c427c09cba0b", "san": "Rb8", "ms": 162, "p": null, "illegal": "", "rambled": "", "read": 666, "wrote": 3}
+{"position": 161, "question": "3491af56ebb643a4", "san": "Nd4", "ms": 527, "p": null, "illegal": "", "rambled": "We need to find the strongest legal move for White. The", "read": 1830, "wrote": 15}
+{"position": 162, "question": "0044709e790a6569", "san": "Bxd7+", "ms": 474, "p": null, "illegal": "", "rambled": "From the position, White has many options. The most aggressi", "read": 1724, "wrote": 17}
+{"position": 163, "question": "7357d1a273fe9df5", "san": "Rb8", "ms": 215, "p": null, "illegal": "", "rambled": "", "read": 808, "wrote": 3}
+{"position": 164, "question": "d013c4dfd3183ef2", "san": "Qc7", "ms": 170, "p": null, "illegal": "", "rambled": "", "read": 709, "wrote": 3}
+{"position": 165, "question": "f6eee30438e7b934", "san": "Nf6", "ms": 155, "p": null, "illegal": "", "rambled": "", "read": 553, "wrote": 3}
+{"position": 166, "question": "45ed94938ab8b910", "san": "Bxf3", "ms": 286, "p": null, "illegal": "Bxd4", "rambled": "", "read": 1408, "wrote": 8}
+{"position": 167, "question": "eeb6c8cd77464d9e", "san": "Na7", "ms": 377, "p": null, "illegal": "Na6", "rambled": "", "read": 1362, "wrote": 14}
+{"position": 168, "question": "e5cc0f0482ba5116", "san": "Nc8", "ms": 208, "p": null, "illegal": "", "rambled": "", "read": 627, "wrote": 3}
+{"position": 169, "question": "848372b4a25d0699", "san": "Rb8", "ms": 180, "p": null, "illegal": "", "rambled": "", "read": 652, "wrote": 3}
+{"position": 170, "question": "cd2db36b36103fbb", "san": "Rg6", "ms": 374, "p": null, "illegal": "Rg8", "rambled": "", "read": 1476, "wrote": 14}
+{"position": 171, "question": "40c045f788f54bbd", "san": "Nb3", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 799, "wrote": 3}
+{"position": 172, "question": "335645c7262bae59", "san": "Nb8", "ms": 467, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1444, "wrote": 15}
+{"position": 173, "question": "63c7db339017d44f", "san": "Nc7", "ms": 193, "p": null, "illegal": "", "rambled": "", "read": 765, "wrote": 3}
+{"position": 174, "question": "100877ec33269016", "san": "Rb8", "ms": 381, "p": null, "illegal": "Rb1", "rambled": "", "read": 1370, "wrote": 15}
+{"position": 175, "question": "1044f47d1d206ce5", "san": "Nc7+", "ms": 288, "p": null, "illegal": "", "rambled": "", "read": 801, "wrote": 12}
+{"position": 176, "question": "4da2b72189bf4085", "san": "Rb8", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 777, "wrote": 3}
+{"position": 177, "question": "9d428c638a7d2d47", "san": "Rb8", "ms": 185, "p": null, "illegal": "", "rambled": "", "read": 777, "wrote": 3}
+{"position": 178, "question": "587c70b7575ec463", "san": "Rb8", "ms": 173, "p": null, "illegal": "", "rambled": "", "read": 710, "wrote": 3}
+{"position": 179, "question": "02b5ca8d6f05cc92", "san": "Qxg1+", "ms": 495, "p": null, "illegal": "", "rambled": "From the position, Black has a queen on g2 and", "read": 1740, "wrote": 17}
+{"position": 180, "question": "2c94a0ff0571f646", "san": "bxc3", "ms": 519, "p": null, "illegal": "", "rambled": "From the position, White has many options. The most aggressi", "read": 1674, "wrote": 16}
+{"position": 181, "question": "5309fbd2292f8431", "san": "Rb1", "ms": 492, "p": null, "illegal": "", "rambled": "From the position, White has several options. The most aggre", "read": 1636, "wrote": 15}
+{"position": 182, "question": "fa48361af4431976", "san": "Ng5", "ms": 174, "p": null, "illegal": "", "rambled": "", "read": 711, "wrote": 3}
+{"position": 183, "question": "de3888f7bdafdbab", "san": "Rb8", "ms": 195, "p": null, "illegal": "", "rambled": "", "read": 724, "wrote": 3}
+{"position": 184, "question": "8803547cf3b5bb2a", "san": "Rxe7+", "ms": 320, "p": null, "illegal": "", "rambled": "", "read": 798, "wrote": 12}
+{"position": 185, "question": "7a057b06ed499593", "san": "Rg8", "ms": 472, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1594, "wrote": 15}
+{"position": 186, "question": "c0341028f8fc6fe0", "san": "Nxe4", "ms": 438, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1606, "wrote": 16}
+{"position": 187, "question": "ba4b9c392adf1f84", "san": "O-O", "ms": 481, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1812, "wrote": 15}
+{"position": 188, "question": "9b1d9a647b1e35d6", "san": "Re8", "ms": 285, "p": null, "illegal": "", "rambled": "", "read": 635, "wrote": 11}
+{"position": 189, "question": "c4e8e6617a40cb0b", "san": "Re1", "ms": 257, "p": null, "illegal": "", "rambled": "", "read": 679, "wrote": 11}
+{"position": 190, "question": "ba1d406a275cc3d9", "san": "Ne3", "ms": 217, "p": null, "illegal": "", "rambled": "", "read": 668, "wrote": 3}
+{"position": 191, "question": "5e33ae4b41beb02f", "san": "Qd8", "ms": 259, "p": null, "illegal": "", "rambled": "", "read": 768, "wrote": 3}
+{"position": 192, "question": "2f6f40c63e987c33", "san": "Ncxe2", "ms": 209, "p": null, "illegal": "", "rambled": "", "read": 739, "wrote": 4}
+{"position": 193, "question": "63a8cb5f85fed965", "san": "Ne7", "ms": 511, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1706, "wrote": 15}
+{"position": 194, "question": "ba2b5c1c4994df25", "san": "Nb5", "ms": 187, "p": null, "illegal": "", "rambled": "", "read": 685, "wrote": 3}
+{"position": 195, "question": "282c13b2f848e29d", "san": "Nf5+", "ms": 278, "p": null, "illegal": "", "rambled": "", "read": 727, "wrote": 12}
+{"position": 196, "question": "e3d25cd94b846931", "san": "Bb5+", "ms": 304, "p": null, "illegal": "", "rambled": "", "read": 610, "wrote": 12}
+{"position": 197, "question": "b3404ded77900ab4", "san": "Nb8", "ms": 316, "p": null, "illegal": "", "rambled": "", "read": 669, "wrote": 3}
+{"position": 198, "question": "89116a77623714ab", "san": "Qe7", "ms": 441, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1496, "wrote": 16}
+{"position": 199, "question": "e7a1ab302b42b759", "san": "Nxf5", "ms": 263, "p": null, "illegal": "", "rambled": "", "read": 755, "wrote": 4}

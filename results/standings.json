@@ -1,0 +1,46 @@
+[
+ {
+  "opponent": "Gemma 4 E2B",
+  "style": "described",
+  "games": 6,
+  "jev_wins": 0,
+  "draws": 5,
+  "jev_losses": 1,
+  "jev_blunders": 9.0,
+  "opponent_blunders": 8.8,
+  "judged": 0
+ },
+ {
+  "opponent": "LFM3 1.7B",
+  "style": "described",
+  "games": 5,
+  "jev_wins": 0,
+  "draws": 5,
+  "jev_losses": 0,
+  "jev_blunders": 10.6,
+  "opponent_blunders": 8.5,
+  "judged": 0
+ },
+ {
+  "opponent": "Llama 3.2 3B",
+  "style": "described",
+  "games": 6,
+  "jev_wins": 3,
+  "draws": 3,
+  "jev_losses": 0,
+  "jev_blunders": 6.1,
+  "opponent_blunders": 9.9,
+  "judged": 0
+ },
+ {
+  "opponent": "Qwen3.5 4B",
+  "style": "described",
+  "games": 6,
+  "jev_wins": 1,
+  "draws": 5,
+  "jev_losses": 0,
+  "jev_blunders": 10.0,
+  "opponent_blunders": 13.0,
+  "judged": 0
+ }
+]

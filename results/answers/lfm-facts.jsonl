@@ -1,0 +1,264 @@
+{"position": 0, "question": "4a6fe74f21584b68", "san": "Nh3", "ms": 1100, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (e4", "read": 2074, "wrote": 15}
+{"position": 1, "question": "cc829549584d5dcc", "san": "Bb5+", "ms": 434, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (e4", "read": 1698, "wrote": 16}
+{"position": 2, "question": "29874d560b66f880", "san": "Qd6", "ms": 255, "p": null, "illegal": "", "rambled": "", "read": 864, "wrote": 3}
+{"position": 3, "question": "14596de8ac59e1b3", "san": "Rb1", "ms": 284, "p": null, "illegal": "", "rambled": "", "read": 1026, "wrote": 3}
+{"position": 4, "question": "4622c2136331c493", "san": "Ba5", "ms": 205, "p": null, "illegal": "", "rambled": "", "read": 769, "wrote": 3}
+{"position": 5, "question": "bc1d95086346b161", "san": "O-O", "ms": 267, "p": null, "illegal": "", "rambled": "", "read": 1056, "wrote": 3}
+{"position": 6, "question": "eeb39ebd5f000fe8", "san": "O-O", "ms": 263, "p": null, "illegal": "", "rambled": "", "read": 1027, "wrote": 3}
+{"position": 7, "question": "71251e86088b0fa5", "san": "Bg6", "ms": 298, "p": null, "illegal": "", "rambled": "", "read": 1273, "wrote": 3}
+{"position": 8, "question": "b890e9b51b1a60db", "san": "Qxc3+", "ms": 485, "p": null, "illegal": "", "rambled": "Qqxf2+ (queen captures pawn on f", "read": 2520, "wrote": 17}
+{"position": 9, "question": "e1a6deb87de54367", "san": "Bd8", "ms": 274, "p": null, "illegal": "", "rambled": "", "read": 978, "wrote": 3}
+{"position": 10, "question": "d93bada08dd7f261", "san": "Qa5+", "ms": 499, "p": null, "illegal": "", "rambled": "From the given position, Black is not in check and wants", "read": 1666, "wrote": 17}
+{"position": 11, "question": "15bbe1215dfe2234", "san": "Nxd4", "ms": 256, "p": null, "illegal": "", "rambled": "", "read": 1016, "wrote": 3}
+{"position": 12, "question": "00d2391eff5f19a4", "san": "Bf6", "ms": 258, "p": null, "illegal": "", "rambled": "", "read": 1198, "wrote": 3}
+{"position": 13, "question": "43bdaeccbfb563ab", "san": "Nd5+", "ms": 437, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 1826, "wrote": 16}
+{"position": 14, "question": "c7724e6039a1446f", "san": "Ng5", "ms": 260, "p": null, "illegal": "", "rambled": "", "read": 977, "wrote": 3}
+{"position": 15, "question": "c7071a13aaec1d76", "san": "Bb5", "ms": 475, "p": null, "illegal": "", "rambled": "From the position and recent moves (e4 c5 Nh", "read": 1686, "wrote": 15}
+{"position": 16, "question": "cbfaa2a804c3646e", "san": "Bd7", "ms": 515, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 1920, "wrote": 15}
+{"position": 17, "question": "98a4184557da778d", "san": "Qf3", "ms": 558, "p": null, "illegal": "", "rambled": "From the analysis of the position and the options given, we", "read": 2082, "wrote": 16}
+{"position": 18, "question": "8f1586221cdd76fc", "san": "Qd6", "ms": 240, "p": null, "illegal": "", "rambled": "", "read": 870, "wrote": 3}
+{"position": 19, "question": "1326ea4b6a632748", "san": "Nf6+", "ms": 352, "p": null, "illegal": "", "rambled": "", "read": 883, "wrote": 12}
+{"position": 20, "question": "d8ac86b456b8adb3", "san": "Nf6+", "ms": 331, "p": null, "illegal": "", "rambled": "", "read": 919, "wrote": 12}
+{"position": 21, "question": "72f90714c39465d2", "san": "Nb4", "ms": 391, "p": null, "illegal": "Nd6", "rambled": "", "read": 2098, "wrote": 14}
+{"position": 22, "question": "f0bd6a73b1872d8c", "san": "O-O", "ms": 486, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 1810, "wrote": 15}
+{"position": 23, "question": "596f1832f2d40efd", "san": "Nd4+", "ms": 379, "p": null, "illegal": "", "rambled": "", "read": 1121, "wrote": 12}
+{"position": 24, "question": "e9aef23c6c2f3e7b", "san": "Nf4", "ms": 595, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 2664, "wrote": 15}
+{"position": 25, "question": "a76461577934312d", "san": "Nd2+", "ms": 384, "p": null, "illegal": "", "rambled": "", "read": 1266, "wrote": 12}
+{"position": 26, "question": "b3b44995677c4833", "san": "Qe2", "ms": 486, "p": null, "illegal": "", "rambled": "From the position, White has several options. The most aggre", "read": 1628, "wrote": 16}
+{"position": 27, "question": "8af66bbe0349b4a6", "san": "Ke8", "ms": 317, "p": null, "illegal": "", "rambled": "", "read": 1365, "wrote": 3}
+{"position": 28, "question": "dac0efd5d1ff30ba", "san": "Ng5", "ms": 186, "p": null, "illegal": "", "rambled": "", "read": 748, "wrote": 3}
+{"position": 29, "question": "a5720f197ab1d58e", "san": "Nc6", "ms": 260, "p": null, "illegal": "", "rambled": "", "read": 912, "wrote": 3}
+{"position": 30, "question": "bdcc4c88b1b29f02", "san": "Bxb4+", "ms": 438, "p": null, "illegal": "Bxd4+", "rambled": "", "read": 1144, "wrote": 17}
+{"position": 31, "question": "69f763d75aaef908", "san": "Nxf7", "ms": 527, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 1910, "wrote": 16}
+{"position": 32, "question": "be6f8d5746a83175", "san": "Qxd2+", "ms": 298, "p": null, "illegal": "", "rambled": "", "read": 1064, "wrote": 5}
+{"position": 33, "question": "57083fb9869f8d2c", "san": "Nd5", "ms": 522, "p": null, "illegal": "", "rambled": "From the position, White is not in check and it's", "read": 1908, "wrote": 15}
+{"position": 34, "question": "6ba126f39502b0ea", "san": "Kd7", "ms": 292, "p": null, "illegal": "", "rambled": "", "read": 1212, "wrote": 3}
+{"position": 35, "question": "618d8d46a85f56a5", "san": "Nd7", "ms": 339, "p": null, "illegal": "Kd7", "rambled": "", "read": 916, "wrote": 12}
+{"position": 36, "question": "33d27a8979ddc8db", "san": "Bc6", "ms": 374, "p": null, "illegal": "Bc4", "rambled": "", "read": 1456, "wrote": 15}
+{"position": 37, "question": "5b9d43717e425178", "san": "Rb8", "ms": 280, "p": null, "illegal": "", "rambled": "", "read": 1299, "wrote": 3}
+{"position": 38, "question": "aa77cb544d26f3b9", "san": "Qxd4+", "ms": 338, "p": null, "illegal": "", "rambled": "", "read": 1009, "wrote": 12}
+{"position": 39, "question": "94261db3dd0ab665", "san": "Ng5", "ms": 514, "p": null, "illegal": "", "rambled": "From the position, White has many options. The most aggressi", "read": 1928, "wrote": 15}
+{"position": 40, "question": "2458a70dced1e256", "san": "Ne7", "ms": 432, "p": null, "illegal": "", "rambled": "We need to pick the best legal move for Black given the", "read": 1698, "wrote": 15}
+{"position": 41, "question": "e258ce278d4c25ed", "san": "Nc6", "ms": 278, "p": null, "illegal": "", "rambled": "", "read": 1035, "wrote": 3}
+{"position": 42, "question": "a88c823132239d4e", "san": "Bb4+", "ms": 464, "p": null, "illegal": "", "rambled": "We need to pick the best legal move for Black given the", "read": 1740, "wrote": 16}
+{"position": 43, "question": "3793190035ff34cf", "san": "Qh6", "ms": 268, "p": null, "illegal": "", "rambled": "", "read": 1075, "wrote": 4}
+{"position": 44, "question": "10711c11787940e2", "san": "Nd7", "ms": 566, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 2304, "wrote": 15}
+{"position": 45, "question": "2ac300b181937411", "san": "Kg8", "ms": 573, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 2338, "wrote": 15}
+{"position": 46, "question": "aa7e838c69798a39", "san": "Kg8", "ms": 337, "p": null, "illegal": "", "rambled": "", "read": 972, "wrote": 11}
+{"position": 47, "question": "ba08cfe9c9fc87e4", "san": "Nc6", "ms": 276, "p": null, "illegal": "", "rambled": "", "read": 1118, "wrote": 3}
+{"position": 48, "question": "b9f4bbb2eea1bc1a", "san": "Bxg3", "ms": 367, "p": null, "illegal": "", "rambled": "", "read": 1437, "wrote": 4}
+{"position": 49, "question": "54a426cbaf18cc37", "san": "Qh6", "ms": 275, "p": null, "illegal": "", "rambled": "", "read": 825, "wrote": 4}
+{"position": 50, "question": "e1065498efac240b", "san": "O-O", "ms": 428, "p": null, "illegal": "", "rambled": "", "read": 1081, "wrote": 12}
+{"position": 51, "question": "bfd5f63b8e055046", "san": "O-O", "ms": 351, "p": null, "illegal": "", "rambled": "", "read": 1005, "wrote": 12}
+{"position": 52, "question": "ae68173f14da8714", "san": "Nb6", "ms": 456, "p": null, "illegal": "Rb1", "rambled": "", "read": 1518, "wrote": 14}
+{"position": 53, "question": "b65f1aa8a2f43e69", "san": "Nd7", "ms": 229, "p": null, "illegal": "", "rambled": "", "read": 1084, "wrote": 3}
+{"position": 54, "question": "d42abb8c07987175", "san": "Kd8", "ms": 138, "p": null, "illegal": "", "rambled": "", "read": 460, "wrote": 3}
+{"position": 55, "question": "3382e0b72e87bdbe", "san": "Qe5", "ms": 452, "p": null, "illegal": "", "rambled": "From the position, White is not in check and Black has", "read": 1876, "wrote": 16}
+{"position": 56, "question": "25e5e8a02a4bff90", "san": "Kd7", "ms": 428, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1842, "wrote": 15}
+{"position": 57, "question": "1db53e77a2920aeb", "san": "Qe5", "ms": 439, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and has many", "read": 2068, "wrote": 16}
+{"position": 58, "question": "fd988422ea1f9bd0", "san": "Bf3", "ms": 259, "p": null, "illegal": "", "rambled": "", "read": 1164, "wrote": 3}
+{"position": 59, "question": "fb7ef1137dba9b3c", "san": "Qh5", "ms": 530, "p": null, "illegal": "", "rambled": "From the given position and recent moves (... Rh2 Q", "read": 1932, "wrote": 16}
+{"position": 60, "question": "e5ff5b5a09f01571", "san": "Nc6", "ms": 237, "p": null, "illegal": "", "rambled": "", "read": 894, "wrote": 3}
+{"position": 61, "question": "62bf598bef310267", "san": "Nc6", "ms": 214, "p": null, "illegal": "", "rambled": "", "read": 736, "wrote": 3}
+{"position": 62, "question": "9a7460d7f3f68d8a", "san": "Qd6", "ms": 414, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and White has", "read": 1788, "wrote": 15}
+{"position": 63, "question": "edd315e73c00a906", "san": "Nc6", "ms": 462, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 c5", "read": 1966, "wrote": 15}
+{"position": 64, "question": "fb70a7a2d231e4e6", "san": "Bc6", "ms": 504, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black in this", "read": 1688, "wrote": 15}
+{"position": 65, "question": "48ac3e099b7444d8", "san": "Nxd7", "ms": 329, "p": null, "illegal": "", "rambled": "", "read": 1106, "wrote": 4}
+{"position": 66, "question": "bb1e9764b680f616", "san": "O-O", "ms": 287, "p": null, "illegal": "", "rambled": "", "read": 892, "wrote": 3}
+{"position": 67, "question": "a3d8b952c7f1b351", "san": "Nh6", "ms": 291, "p": null, "illegal": "", "rambled": "", "read": 1070, "wrote": 5}
+{"position": 68, "question": "0a6bff55c1012ffc", "san": "Nd6", "ms": 501, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2010, "wrote": 15}
+{"position": 69, "question": "65156e7d97053716", "san": "Qxd2+", "ms": 538, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and White just", "read": 2158, "wrote": 17}
+{"position": 70, "question": "ee4659b16c2b5bfb", "san": "Qa4+", "ms": 312, "p": null, "illegal": "", "rambled": "", "read": 845, "wrote": 12}
+{"position": 71, "question": "b86b1a5dcbb46b73", "san": "Qg6+", "ms": 271, "p": null, "illegal": "", "rambled": "", "read": 913, "wrote": 12}
+{"position": 72, "question": "41e03b459f68eb94", "san": "Qd8", "ms": 519, "p": null, "illegal": "", "rambled": "From the given position, Black is not in check and it", "read": 1944, "wrote": 16}
+{"position": 73, "question": "39038e65b8091fa4", "san": "Rb8+", "ms": 367, "p": null, "illegal": "", "rambled": "", "read": 1015, "wrote": 12}
+{"position": 74, "question": "12c3e732ea91d4cd", "san": "Rb8+", "ms": 321, "p": null, "illegal": "", "rambled": "", "read": 887, "wrote": 12}
+{"position": 75, "question": "8192117099413985", "san": "Nh6", "ms": 501, "p": null, "illegal": "", "rambled": "From the recent moves \"e4 c5 Na3 d", "read": 1768, "wrote": 15}
+{"position": 76, "question": "1edc333452b8235f", "san": "Rc8", "ms": 256, "p": null, "illegal": "", "rambled": "", "read": 936, "wrote": 3}
+{"position": 77, "question": "6826eb119c0deb21", "san": "Bxh3", "ms": 502, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1814, "wrote": 16}
+{"position": 78, "question": "54db6848ae903c32", "san": "Kd2", "ms": 202, "p": null, "illegal": "", "rambled": "", "read": 390, "wrote": 3}
+{"position": 79, "question": "3794dbdf8e172d82", "san": "Nf6", "ms": 567, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 Nc", "read": 1994, "wrote": 15}
+{"position": 80, "question": "e501f20f32fe4bb5", "san": "Nf6", "ms": 406, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 Nc", "read": 1736, "wrote": 15}
+{"position": 81, "question": "b876c58ed98440eb", "san": "Rf1", "ms": 283, "p": null, "illegal": "", "rambled": "", "read": 651, "wrote": 12}
+{"position": 82, "question": "5fd8b62ba5e97188", "san": "Rg8", "ms": 296, "p": null, "illegal": "", "rambled": "", "read": 830, "wrote": 11}
+{"position": 83, "question": "fdf631b1cefc82be", "san": "Ng5", "ms": 500, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 1678, "wrote": 15}
+{"position": 84, "question": "081cec006e460c74", "san": "Bd6", "ms": 306, "p": null, "illegal": "", "rambled": "", "read": 1157, "wrote": 3}
+{"position": 85, "question": "bbee39e42b4c5771", "san": "Bd2", "ms": 286, "p": null, "illegal": "", "rambled": "", "read": 1172, "wrote": 3}
+{"position": 86, "question": "18d1a0283fde3d48", "san": "Qd6", "ms": 249, "p": null, "illegal": "", "rambled": "", "read": 990, "wrote": 3}
+{"position": 87, "question": "93b2df635dce4873", "san": "Qd6", "ms": 198, "p": null, "illegal": "", "rambled": "", "read": 863, "wrote": 3}
+{"position": 88, "question": "5073fe92818a9a19", "san": "Kxf3", "ms": 266, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 904, "wrote": 16}
+{"position": 89, "question": "005b541e4049df2e", "san": "Qh5", "ms": 475, "p": null, "illegal": "", "rambled": "From the given position and recent moves (...b6),", "read": 2362, "wrote": 16}
+{"position": 90, "question": "df1e705827236410", "san": "Bg5", "ms": 438, "p": null, "illegal": "", "rambled": "From the position, White has bishop on h4 and knight", "read": 1724, "wrote": 15}
+{"position": 91, "question": "7fe28b5c62dd6637", "san": "Qd6", "ms": 209, "p": null, "illegal": "", "rambled": "", "read": 678, "wrote": 3}
+{"position": 92, "question": "5ac45ba004f6fc71", "san": "Bb5+", "ms": 543, "p": null, "illegal": "", "rambled": "From the analysis of recent moves and options, the strongest", "read": 1948, "wrote": 16}
+{"position": 93, "question": "d43d8ea867c6cfa2", "san": "Ne7", "ms": 422, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1734, "wrote": 15}
+{"position": 94, "question": "004fc2040fa95a84", "san": "Be6", "ms": 465, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and White has", "read": 1764, "wrote": 15}
+{"position": 95, "question": "8cb8bfbcf894d28d", "san": "Qe7+", "ms": 345, "p": null, "illegal": "", "rambled": "", "read": 988, "wrote": 12}
+{"position": 96, "question": "f7b4989e0f0f5aa5", "san": "Ne6", "ms": 295, "p": null, "illegal": "", "rambled": "", "read": 1255, "wrote": 3}
+{"position": 97, "question": "7abf487bef854c8d", "san": "Qd6", "ms": 283, "p": null, "illegal": "", "rambled": "", "read": 973, "wrote": 3}
+{"position": 98, "question": "6894f65cf9a1f2cd", "san": "Rb7", "ms": 271, "p": null, "illegal": "", "rambled": "", "read": 891, "wrote": 3}
+{"position": 99, "question": "76d0699272bd5772", "san": "Nd5", "ms": 229, "p": null, "illegal": "", "rambled": "", "read": 1062, "wrote": 3}
+{"position": 100, "question": "2251266ddf67bd78", "san": "Qxd8+", "ms": 605, "p": null, "illegal": "", "rambled": "From the position, White has queen on d3, black", "read": 2400, "wrote": 17}
+{"position": 101, "question": "8f747da07b522da0", "san": "Rxa7", "ms": 225, "p": null, "illegal": "", "rambled": "", "read": 713, "wrote": 4}
+{"position": 102, "question": "a4d2786b38530721", "san": "Ng5", "ms": 282, "p": null, "illegal": "", "rambled": "", "read": 965, "wrote": 3}
+{"position": 103, "question": "3c0929be198154c8", "san": "Nd7", "ms": 293, "p": null, "illegal": "", "rambled": "", "read": 1003, "wrote": 3}
+{"position": 104, "question": "5fad7cf215a1400e", "san": "Qh5+", "ms": 563, "p": null, "illegal": "", "rambled": "We need to find the strongest legal move for White. The", "read": 2040, "wrote": 17}
+{"position": 105, "question": "ea724e542681029b", "san": "Qd6", "ms": 286, "p": null, "illegal": "", "rambled": "", "read": 949, "wrote": 3}
+{"position": 106, "question": "77d3c2d683b9bf14", "san": "Bd2", "ms": 568, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2440, "wrote": 15}
+{"position": 107, "question": "55c843e3c7e39a06", "san": "Qb5", "ms": 329, "p": null, "illegal": "", "rambled": "", "read": 1096, "wrote": 4}
+{"position": 108, "question": "54c19ca04169c39e", "san": "Nd3", "ms": 580, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2576, "wrote": 15}
+{"position": 109, "question": "2d0dc5fa9cec2492", "san": "exf5", "ms": 491, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2116, "wrote": 16}
+{"position": 110, "question": "75413a19485f14be", "san": "Rc7", "ms": 185, "p": null, "illegal": "", "rambled": "", "read": 887, "wrote": 3}
+{"position": 111, "question": "b8d730b4aa67f9a6", "san": "Qd6", "ms": 491, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 c5", "read": 1654, "wrote": 15}
+{"position": 112, "question": "9aa931ac49d65790", "san": "Nd5", "ms": 543, "p": null, "illegal": "", "rambled": "From the position, White has a knight on c3 and", "read": 2022, "wrote": 15}
+{"position": 113, "question": "d5b234a70c5efe79", "san": "O-O", "ms": 289, "p": null, "illegal": "", "rambled": "", "read": 1072, "wrote": 3}
+{"position": 114, "question": "c0af2dffd9eb3b1b", "san": "Qf8", "ms": 461, "p": null, "illegal": "", "rambled": "From the position and recent moves (... c5 O-O", "read": 2102, "wrote": 16}
+{"position": 115, "question": "32f8db309752fd91", "san": "Nd4", "ms": 277, "p": null, "illegal": "", "rambled": "", "read": 856, "wrote": 3}
+{"position": 116, "question": "c20c160717ea703f", "san": "Qe7", "ms": 233, "p": null, "illegal": "", "rambled": "", "read": 1020, "wrote": 4}
+{"position": 117, "question": "15fd54eff5ae0386", "san": "O-O", "ms": 336, "p": null, "illegal": "", "rambled": "", "read": 944, "wrote": 12}
+{"position": 118, "question": "fb311255a34ad0da", "san": "Qh6", "ms": 293, "p": null, "illegal": "", "rambled": "", "read": 1014, "wrote": 4}
+{"position": 119, "question": "7b7ff026129fc189", "san": "Qf3", "ms": 292, "p": null, "illegal": "", "rambled": "", "read": 1245, "wrote": 4}
+{"position": 120, "question": "89d5464aad1d00e5", "san": "Ne6", "ms": 509, "p": null, "illegal": "", "rambled": "From the position, White has knights on f4 and", "read": 2320, "wrote": 15}
+{"position": 121, "question": "0f273112abf02549", "san": "O-O", "ms": 290, "p": null, "illegal": "", "rambled": "", "read": 1006, "wrote": 3}
+{"position": 122, "question": "da4eb776e94072ec", "san": "O-O", "ms": 272, "p": null, "illegal": "", "rambled": "", "read": 1001, "wrote": 3}
+{"position": 123, "question": "5e8627a56b0b112a", "san": "Qf3", "ms": 352, "p": null, "illegal": "", "rambled": "", "read": 1352, "wrote": 4}
+{"position": 124, "question": "b5ea901230979f3a", "san": "Qa6", "ms": 210, "p": null, "illegal": "", "rambled": "", "read": 960, "wrote": 4}
+{"position": 125, "question": "689ba3159fd31990", "san": "Qxd5", "ms": 292, "p": null, "illegal": "", "rambled": "", "read": 1189, "wrote": 4}
+{"position": 126, "question": "bbbb8b7187cb55e7", "san": "Nb5", "ms": 227, "p": null, "illegal": "", "rambled": "", "read": 974, "wrote": 3}
+{"position": 127, "question": "d5dbc3cedf8a0982", "san": "Nd4", "ms": 264, "p": null, "illegal": "", "rambled": "", "read": 1076, "wrote": 3}
+{"position": 128, "question": "caa595319547ef28", "san": "Rf8", "ms": 323, "p": null, "illegal": "", "rambled": "", "read": 874, "wrote": 9}
+{"position": 129, "question": "4d4245c9064f81d3", "san": "Rd1", "ms": 571, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 1972, "wrote": 15}
+{"position": 130, "question": "5625240be96d6ade", "san": "O-O-O", "ms": 398, "p": null, "illegal": "", "rambled": "", "read": 1187, "wrote": 12}
+{"position": 131, "question": "efa29b57dec8bbff", "san": "Qd4", "ms": 481, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (a3", "read": 1908, "wrote": 16}
+{"position": 132, "question": "da39accbfab799a3", "san": "Kd6", "ms": 292, "p": null, "illegal": "", "rambled": "", "read": 1068, "wrote": 3}
+{"position": 133, "question": "f4a831d6690166b6", "san": "Nd7", "ms": 213, "p": null, "illegal": "", "rambled": "", "read": 1068, "wrote": 3}
+{"position": 134, "question": "5916854082f3180c", "san": "Qxd5", "ms": 186, "p": null, "illegal": "", "rambled": "", "read": 839, "wrote": 4}
+{"position": 135, "question": "95def17058d3e1dd", "san": "Qe7", "ms": 338, "p": null, "illegal": "", "rambled": "", "read": 1178, "wrote": 10}
+{"position": 136, "question": "8e569e1d81b3c8e5", "san": "Kd8", "ms": 286, "p": null, "illegal": "", "rambled": "", "read": 1043, "wrote": 3}
+{"position": 137, "question": "f618363531ba54aa", "san": "Ne7+", "ms": 528, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2244, "wrote": 16}
+{"position": 138, "question": "d904875a12decf77", "san": "Qe7", "ms": 328, "p": null, "illegal": "", "rambled": "", "read": 1333, "wrote": 4}
+{"position": 139, "question": "b5c80cbb2f64330b", "san": "Qf6", "ms": 574, "p": null, "illegal": "", "rambled": "We need to find the strongest legal move for White. The", "read": 2508, "wrote": 16}
+{"position": 140, "question": "f87b5ff5da1b0674", "san": "Bf8", "ms": 278, "p": null, "illegal": "", "rambled": "", "read": 1334, "wrote": 3}
+{"position": 141, "question": "f7e5158df9a9316e", "san": "Qe7", "ms": 329, "p": null, "illegal": "", "rambled": "", "read": 1156, "wrote": 4}
+{"position": 142, "question": "50a2ce4ca85f18fe", "san": "Bb4+", "ms": 509, "p": null, "illegal": "", "rambled": "From the analysis of the position and the options given, we", "read": 1996, "wrote": 16}
+{"position": 143, "question": "dbde8da2c2466da1", "san": "Bb4+", "ms": 534, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 Ng1", "read": 1914, "wrote": 16}
+{"position": 144, "question": "3352a06dd86d0fc7", "san": "Nd6+", "ms": 575, "p": null, "illegal": "", "rambled": "We need to find the strongest legal move for White given the", "read": 2084, "wrote": 16}
+{"position": 145, "question": "eba0000f6894d9d0", "san": "Qa5+", "ms": 337, "p": null, "illegal": "", "rambled": "", "read": 744, "wrote": 12}
+{"position": 146, "question": "bdd6a3f850dd346e", "san": "Nd5", "ms": 253, "p": null, "illegal": "", "rambled": "", "read": 1000, "wrote": 3}
+{"position": 147, "question": "a4ba90e5d8f3cadb", "san": "Nd5", "ms": 457, "p": null, "illegal": "", "rambled": "From the position and recent moves, White has a knight on", "read": 1626, "wrote": 15}
+{"position": 148, "question": "fe8a331f912231f4", "san": "Bf8", "ms": 257, "p": null, "illegal": "", "rambled": "", "read": 791, "wrote": 3}
+{"position": 149, "question": "6ea06fc8863ddf12", "san": "Rb8", "ms": 532, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 c5", "read": 1614, "wrote": 15}
+{"position": 150, "question": "68d9671f277a7fcd", "san": "Nxf3+", "ms": 359, "p": null, "illegal": "", "rambled": "", "read": 1013, "wrote": 12}
+{"position": 151, "question": "e9217fd33820d027", "san": "Nd2", "ms": 473, "p": null, "illegal": "Nd3", "rambled": "", "read": 1952, "wrote": 15}
+{"position": 152, "question": "beed55d4eec2e870", "san": "Rb1", "ms": 432, "p": null, "illegal": "", "rambled": "From the position, White has a bishop on b5 and", "read": 1728, "wrote": 15}
+{"position": 153, "question": "14dbf26e56405710", "san": "Nb8", "ms": 292, "p": null, "illegal": "", "rambled": "", "read": 1063, "wrote": 3}
+{"position": 154, "question": "7733aba4c5b567d9", "san": "Nd4", "ms": 200, "p": null, "illegal": "", "rambled": "", "read": 1027, "wrote": 3}
+{"position": 155, "question": "712268632777f302", "san": "Qe7+", "ms": 405, "p": null, "illegal": "", "rambled": "", "read": 1369, "wrote": 12}
+{"position": 156, "question": "65fe4751085406fe", "san": "Qxd1", "ms": 275, "p": null, "illegal": "", "rambled": "", "read": 1266, "wrote": 4}
+{"position": 157, "question": "5c08797a9436a612", "san": "Nd7", "ms": 531, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (... ex", "read": 1868, "wrote": 15}
+{"position": 158, "question": "f7b755cac9482d3c", "san": "Qf5", "ms": 290, "p": null, "illegal": "", "rambled": "", "read": 1231, "wrote": 4}
+{"position": 159, "question": "b622a606240a9938", "san": "Bxh6", "ms": 287, "p": null, "illegal": "", "rambled": "", "read": 1055, "wrote": 4}
+{"position": 160, "question": "6bbb936d37f6c7d4", "san": "O-O", "ms": 257, "p": null, "illegal": "", "rambled": "", "read": 840, "wrote": 12}
+{"position": 161, "question": "b2c2a22cc8b2163c", "san": "O-O-O", "ms": 747, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 3304, "wrote": 17}
+{"position": 162, "question": "4ec1f75936af34fa", "san": "Qe3+", "ms": 550, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 3004, "wrote": 17}
+{"position": 163, "question": "5d6f62d5aa1dfa05", "san": "Rf3", "ms": 386, "p": null, "illegal": "", "rambled": "", "read": 1275, "wrote": 11}
+{"position": 164, "question": "c26ab499509259b1", "san": "Qc7", "ms": 253, "p": null, "illegal": "", "rambled": "", "read": 877, "wrote": 3}
+{"position": 165, "question": "4ba1f6a9e476d1df", "san": "Nc6", "ms": 222, "p": null, "illegal": "", "rambled": "", "read": 646, "wrote": 3}
+{"position": 166, "question": "215a9151f0571440", "san": "Bxf3", "ms": 528, "p": null, "illegal": "", "rambled": "From the position, Black has a strong opportunity after ...B", "read": 2016, "wrote": 16}
+{"position": 167, "question": "93e24e6b7efd9319", "san": "Rc8", "ms": 225, "p": null, "illegal": "", "rambled": "", "read": 1084, "wrote": 3}
+{"position": 168, "question": "f6fdb5efe2770d36", "san": "Rxb4", "ms": 256, "p": null, "illegal": "", "rambled": "", "read": 859, "wrote": 3}
+{"position": 169, "question": "d6230bda98fd2272", "san": "Rb8", "ms": 265, "p": null, "illegal": "", "rambled": "", "read": 859, "wrote": 9}
+{"position": 170, "question": "369058d0efec5125", "san": "Bg7", "ms": 443, "p": null, "illegal": "Bgc5+", "rambled": "", "read": 2316, "wrote": 15}
+{"position": 171, "question": "ebb0b00b14c87621", "san": "Ne7", "ms": 276, "p": null, "illegal": "", "rambled": "", "read": 1046, "wrote": 3}
+{"position": 172, "question": "289fc6de0c2787c8", "san": "Bf6", "ms": 492, "p": null, "illegal": "", "rambled": "From the given position and recent moves (... Nb5", "read": 1894, "wrote": 15}
+{"position": 173, "question": "88c4b9a2870b268b", "san": "Nc7", "ms": 281, "p": null, "illegal": "", "rambled": "", "read": 950, "wrote": 3}
+{"position": 174, "question": "f52a9ead62f92760", "san": "Rb8", "ms": 228, "p": null, "illegal": "", "rambled": "", "read": 1020, "wrote": 3}
+{"position": 175, "question": "27fb07f087a0f90d", "san": "Nc7+", "ms": 552, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White. The", "read": 2108, "wrote": 16}
+{"position": 176, "question": "15d7226cff842bb6", "san": "Rb8", "ms": 479, "p": null, "illegal": "", "rambled": "From the position and recent moves (Nxd3+ K", "read": 2010, "wrote": 15}
+{"position": 177, "question": "6199237b47948331", "san": "Rb8", "ms": 347, "p": null, "illegal": "", "rambled": "", "read": 991, "wrote": 12}
+{"position": 178, "question": "1900b764deed9172", "san": "Rb8", "ms": 330, "p": null, "illegal": "", "rambled": "", "read": 872, "wrote": 12}
+{"position": 179, "question": "3148026a788aa5b6", "san": "Qf1+", "ms": 574, "p": null, "illegal": "", "rambled": "We need to pick the best legal move for Black given the", "read": 2684, "wrote": 17}
+{"position": 180, "question": "190ff95be7f95878", "san": "Bxe5", "ms": 516, "p": null, "illegal": "", "rambled": "From the position, White has many options. The most promisin", "read": 2576, "wrote": 16}
+{"position": 181, "question": "e8c323e33329ff20", "san": "Be5", "ms": 571, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2630, "wrote": 15}
+{"position": 182, "question": "747eab50872238d4", "san": "Ne5", "ms": 259, "p": null, "illegal": "", "rambled": "", "read": 901, "wrote": 3}
+{"position": 183, "question": "bd7368f357897f35", "san": "O-O", "ms": 210, "p": null, "illegal": "", "rambled": "", "read": 883, "wrote": 3}
+{"position": 184, "question": "f6e34628285214bb", "san": "Rxe7+", "ms": 497, "p": null, "illegal": "", "rambled": "We need to parse the position.", "read": 2480, "wrote": 12}
+{"position": 185, "question": "564927e061a8a70e", "san": "Rg8", "ms": 487, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 1982, "wrote": 15}
+{"position": 186, "question": "a85644cec8d5b813", "san": "Nxe4", "ms": 488, "p": null, "illegal": "", "rambled": "We need to find the best legal move for Black given the", "read": 1994, "wrote": 16}
+{"position": 187, "question": "22b279edbc970edd", "san": "O-O", "ms": 343, "p": null, "illegal": "", "rambled": "", "read": 1417, "wrote": 12}
+{"position": 188, "question": "266ea98e297af10a", "san": "Rb8", "ms": 485, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1912, "wrote": 15}
+{"position": 189, "question": "d16e4640f781c663", "san": "Ne3", "ms": 565, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2088, "wrote": 15}
+{"position": 190, "question": "8134063bdc1d02d1", "san": "Ne5", "ms": 458, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White. The", "read": 1804, "wrote": 15}
+{"position": 191, "question": "037173fb0fcc6d6d", "san": "Qd8", "ms": 558, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1990, "wrote": 15}
+{"position": 192, "question": "76d790b64d6ded43", "san": "Nb5", "ms": 290, "p": null, "illegal": "", "rambled": "", "read": 1147, "wrote": 3}
+{"position": 193, "question": "b1a1d2d242c6b1f3", "san": "O-O-O", "ms": 384, "p": null, "illegal": "", "rambled": "", "read": 1146, "wrote": 12}
+{"position": 194, "question": "234f12489f907d9c", "san": "Nb5", "ms": 274, "p": null, "illegal": "", "rambled": "", "read": 842, "wrote": 3}
+{"position": 195, "question": "c85ec61ff83bbdc6", "san": "Bb4+", "ms": 491, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 2136, "wrote": 16}
+{"position": 196, "question": "ecb0dbb75594fb93", "san": "Rh1", "ms": 267, "p": null, "illegal": "", "rambled": "", "read": 806, "wrote": 3}
+{"position": 197, "question": "ad367708685cd43a", "san": "Nb4", "ms": 279, "p": null, "illegal": "", "rambled": "", "read": 910, "wrote": 3}
+{"position": 198, "question": "57112b9a69255132", "san": "Qf6", "ms": 485, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 2160, "wrote": 16}
+{"position": 199, "question": "9c8d84f95ca2e3c0", "san": "Bf1", "ms": 485, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2238, "wrote": 15}
+{"position": 182, "question": "dd8194647c986e2c", "san": "Ne5", "ms": 774, "p": null, "illegal": "", "rambled": "", "read": 915, "wrote": 3}
+{"position": 0, "question": "8edee86df207920c", "san": "Bxb5", "ms": 1439, "p": null, "illegal": "", "rambled": "From the given position and recent moves (e4 c5", "read": 2080, "wrote": 16}
+{"position": 2, "question": "60a153a200d6cd07", "san": "Qd6", "ms": 265, "p": null, "illegal": "", "rambled": "", "read": 867, "wrote": 3}
+{"position": 3, "question": "79172dbdba7bd4e5", "san": "Qxd8+", "ms": 667, "p": null, "illegal": "", "rambled": "", "read": 1029, "wrote": 12}
+{"position": 5, "question": "8ebb8efc0e2f7964", "san": "Bxf3", "ms": 1454, "p": null, "illegal": "", "rambled": "", "read": 1062, "wrote": 4}
+{"position": 6, "question": "b6012e0846885bfb", "san": "Bxc3+", "ms": 823, "p": null, "illegal": "", "rambled": "", "read": 1036, "wrote": 12}
+{"position": 7, "question": "76ac0faa37287546", "san": "Bg6", "ms": 650, "p": null, "illegal": "", "rambled": "", "read": 1278, "wrote": 3}
+{"position": 14, "question": "bdadf6f60b8c217b", "san": "Ng5", "ms": 797, "p": null, "illegal": "", "rambled": "", "read": 982, "wrote": 3}
+{"position": 15, "question": "7d124feac034d0d5", "san": "Bxa6", "ms": 614, "p": null, "illegal": "", "rambled": "", "read": 846, "wrote": 4}
+{"position": 16, "question": "19849e5e34928699", "san": "Bd7", "ms": 1324, "p": null, "illegal": "", "rambled": "From the position, Black is not in check and White has", "read": 1930, "wrote": 15}
+{"position": 17, "question": "4d3f8b5877667201", "san": "Qf3", "ms": 1049, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (... d", "read": 2088, "wrote": 16}
+{"position": 23, "question": "c75f318e8b671dcd", "san": "Nd2", "ms": 376, "p": null, "illegal": "", "rambled": "", "read": 1126, "wrote": 3}
+{"position": 29, "question": "8a57dcb9dea57905", "san": "Qc2", "ms": 1839, "p": null, "illegal": "Qxd5", "rambled": "", "read": 1830, "wrote": 8}
+{"position": 45, "question": "eb8d48a6c119fdf1", "san": "Qf8", "ms": 643, "p": null, "illegal": "", "rambled": "", "read": 1172, "wrote": 4}
+{"position": 46, "question": "3ce989a27292705d", "san": "Kg8", "ms": 354, "p": null, "illegal": "", "rambled": "", "read": 982, "wrote": 11}
+{"position": 48, "question": "606a9258d9bb585d", "san": "Bxg3", "ms": 520, "p": null, "illegal": "", "rambled": "", "read": 1442, "wrote": 4}
+{"position": 65, "question": "f5af9bedc0145f9c", "san": "Nxc6", "ms": 787, "p": null, "illegal": "", "rambled": "", "read": 1109, "wrote": 4}
+{"position": 77, "question": "bce6b01e622cbeed", "san": "Bxh3", "ms": 785, "p": null, "illegal": "Bxd3", "rambled": "", "read": 1830, "wrote": 8}
+{"position": 85, "question": "968db1dbd9efa2c8", "san": "Bd2", "ms": 716, "p": null, "illegal": "", "rambled": "", "read": 1177, "wrote": 3}
+{"position": 87, "question": "64d1bbf44a196ebb", "san": "Qd6", "ms": 440, "p": null, "illegal": "", "rambled": "", "read": 866, "wrote": 3}
+{"position": 89, "question": "9233ed49287ee1bd", "san": "Qh5", "ms": 2255, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2388, "wrote": 16}
+{"position": 90, "question": "20fe1867f4911629", "san": "Bg5", "ms": 1036, "p": null, "illegal": "", "rambled": "From the position and recent moves (Black just played ...Bx", "read": 1736, "wrote": 15}
+{"position": 91, "question": "f8c1fedba7411d16", "san": "dxe4", "ms": 441, "p": null, "illegal": "", "rambled": "", "read": 681, "wrote": 4}
+{"position": 100, "question": "2f2344df41f26565", "san": "Qxd8+", "ms": 1249, "p": null, "illegal": "", "rambled": "From the position, White has queen on d3, black", "read": 2406, "wrote": 17}
+{"position": 105, "question": "4862a616d940085e", "san": "Qd6", "ms": 750, "p": null, "illegal": "", "rambled": "", "read": 952, "wrote": 3}
+{"position": 108, "question": "b6377b2f4e5e6b5f", "san": "Nd3", "ms": 1676, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2582, "wrote": 15}
+{"position": 109, "question": "4fb656100b985b24", "san": "exf5", "ms": 648, "p": null, "illegal": "", "rambled": "", "read": 1063, "wrote": 4}
+{"position": 113, "question": "e8cede4d7465a56d", "san": "Bxc3+", "ms": 561, "p": null, "illegal": "", "rambled": "", "read": 1075, "wrote": 5}
+{"position": 114, "question": "835eba5ac358453c", "san": "Bxc3", "ms": 346, "p": null, "illegal": "", "rambled": "", "read": 1054, "wrote": 4}
+{"position": 121, "question": "4991c203adc7920a", "san": "O-O", "ms": 310, "p": null, "illegal": "", "rambled": "", "read": 1009, "wrote": 3}
+{"position": 122, "question": "5a60a771c2a54ff7", "san": "O-O", "ms": 1248, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 2008, "wrote": 15}
+{"position": 123, "question": "03875fdb81c7cc52", "san": "Qf3", "ms": 1042, "p": null, "illegal": "", "rambled": "", "read": 1355, "wrote": 4}
+{"position": 126, "question": "6cf4f312121f29fe", "san": "Nb5", "ms": 323, "p": null, "illegal": "", "rambled": "", "read": 977, "wrote": 3}
+{"position": 128, "question": "a4e3b2ebdd7578eb", "san": "Bxf3+", "ms": 747, "p": null, "illegal": "", "rambled": "", "read": 877, "wrote": 12}
+{"position": 129, "question": "43db55748cd5e82b", "san": "Rxe7+", "ms": 2155, "p": null, "illegal": "Rxd7+", "rambled": "", "read": 1978, "wrote": 17}
+{"position": 130, "question": "f984cf0692874a0a", "san": "O-O-O", "ms": 978, "p": null, "illegal": "", "rambled": "", "read": 1197, "wrote": 12}
+{"position": 135, "question": "a246746a3ee3b421", "san": "Qe7", "ms": 591, "p": null, "illegal": "", "rambled": "", "read": 1181, "wrote": 10}
+{"position": 137, "question": "1f0e7a50e425aff6", "san": "Ne7+", "ms": 775, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White. The", "read": 2250, "wrote": 16}
+{"position": 138, "question": "880a70200bcbd8fb", "san": "Qf6", "ms": 1057, "p": null, "illegal": "", "rambled": "", "read": 1336, "wrote": 4}
+{"position": 140, "question": "864b9a09c75fb7fa", "san": "Bf8", "ms": 918, "p": null, "illegal": "", "rambled": "", "read": 1344, "wrote": 3}
+{"position": 143, "question": "8cfd0c2c4e122d7f", "san": "Na6", "ms": 1658, "p": null, "illegal": "", "rambled": "We need to choose the best legal move for Black given the", "read": 1920, "wrote": 15}
+{"position": 145, "question": "a5c75c47d14666ac", "san": "Qb6", "ms": 589, "p": null, "illegal": "", "rambled": "", "read": 747, "wrote": 4}
+{"position": 150, "question": "897c05bc7ba3654a", "san": "Nxf3+", "ms": 1024, "p": null, "illegal": "", "rambled": "", "read": 1019, "wrote": 12}
+{"position": 151, "question": "e250981bd5ec786e", "san": "Nd5", "ms": 442, "p": null, "illegal": "", "rambled": "", "read": 979, "wrote": 3}
+{"position": 152, "question": "d84a2f84da106643", "san": "Rb1", "ms": 1290, "p": null, "illegal": "", "rambled": "From the position, White has a bishop on b5 and", "read": 1734, "wrote": 15}
+{"position": 159, "question": "c0cd73aedb3627c3", "san": "Bxc3+", "ms": 918, "p": null, "illegal": "", "rambled": "", "read": 1058, "wrote": 12}
+{"position": 160, "question": "f39a8c2d3f69dedc", "san": "Bxc3", "ms": 254, "p": null, "illegal": "", "rambled": "", "read": 843, "wrote": 4}
+{"position": 161, "question": "f879b16921e31bb9", "san": "O-O-O", "ms": 3218, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 3314, "wrote": 17}
+{"position": 163, "question": "e5bc54d2189ed87d", "san": "Rf6", "ms": 784, "p": null, "illegal": "", "rambled": "", "read": 1283, "wrote": 3}
+{"position": 166, "question": "404a3c795819d601", "san": "cxd4", "ms": 484, "p": null, "illegal": "", "rambled": "", "read": 1024, "wrote": 4}
+{"position": 170, "question": "6d686df4beb1aed4", "san": "Bg7", "ms": 1994, "p": null, "illegal": "Bgc5+", "rambled": "", "read": 2322, "wrote": 15}
+{"position": 171, "question": "0d655195f9a8bc54", "san": "Ne7", "ms": 1493, "p": null, "illegal": "Ne4", "rambled": "", "read": 2104, "wrote": 15}
+{"position": 172, "question": "4604312afe934336", "san": "Bf6", "ms": 343, "p": null, "illegal": "", "rambled": "", "read": 950, "wrote": 3}
+{"position": 174, "question": "1d5fa942358bdb0a", "san": "Rb8", "ms": 405, "p": null, "illegal": "", "rambled": "", "read": 1025, "wrote": 3}
+{"position": 175, "question": "745e3075fd514600", "san": "Bxe5", "ms": 2105, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White. The", "read": 2114, "wrote": 16}
+{"position": 176, "question": "c639cca9038691d4", "san": "Rb8", "ms": 873, "p": null, "illegal": "", "rambled": "", "read": 1008, "wrote": 3}
+{"position": 177, "question": "2df0cb186fb113bc", "san": "Rb8", "ms": 1008, "p": null, "illegal": "", "rambled": "From the analysis of the position and recent moves (...Rh", "read": 1988, "wrote": 15}
+{"position": 178, "question": "d0366326a0bb4c80", "san": "Rb8", "ms": 1194, "p": null, "illegal": "", "rambled": "", "read": 875, "wrote": 12}
+{"position": 179, "question": "97b4041e7eba7d6c", "san": "Qf1+", "ms": 1048, "p": null, "illegal": "", "rambled": "We need to pick the best legal move for Black given the", "read": 2694, "wrote": 17}
+{"position": 181, "question": "3038a23eca94c47f", "san": "Be5", "ms": 2440, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2640, "wrote": 15}
+{"position": 187, "question": "6cf73f138d7c02a7", "san": "O-O", "ms": 1052, "p": null, "illegal": "", "rambled": "", "read": 1425, "wrote": 12}
+{"position": 193, "question": "325e723024a2c1ee", "san": "O-O-O", "ms": 592, "p": null, "illegal": "", "rambled": "", "read": 1149, "wrote": 12}
+{"position": 195, "question": "edb4423285706dd9", "san": "Nxf1+", "ms": 1870, "p": null, "illegal": "Nxd4+", "rambled": "", "read": 2152, "wrote": 17}
+{"position": 199, "question": "ae1616a7c0b6b118", "san": "Nf3", "ms": 1477, "p": null, "illegal": "", "rambled": "We need to choose the strongest legal move for White given t", "read": 2244, "wrote": 15}
