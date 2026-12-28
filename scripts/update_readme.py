@@ -45,7 +45,7 @@ def lost(row: dict[str, Any] | None) -> str:
 def score_table(rows: list[dict[str, Any]]) -> str:
     scores = {row["player"]: row for row in rows}
     lines = [
-        "| Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | One more line |",
+        "| Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | Winning chance lost, one more line |",
         "|---|---:|---:|---:|---:|",
     ]
     for key, name in {**jev_names(scores), **SMALL}.items():

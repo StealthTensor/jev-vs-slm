@@ -34,11 +34,11 @@ Asked again, Qwen still gives its queen away without the line, and moves a bisho
 Stockfish says how much winning chance each move throws away compared with the best one, from 0 to 100. A **blunder** throws away 15 points or more. The ranges are 95% intervals.
 
 <!-- scores -->
-| Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | One more line |
+| Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | Winning chance lost, one more line |
 |---|---:|---:|---:|---:|
 | **Jev 1.13** | 54% | 23% (136 positions) | 23.7 (20.6 to 26.6) | 9.0 (7.1 to 11.0) |
-| **Qwen3.5 4B** | 58% | 39% (137 positions) | 25.4 (22.5 to 28.4) | 17.1 (14.1 to 20.4) |
-| **Gemma 4 E2B** | 52% | 36% (137 positions) | 21.9 (19.1 to 24.7) | 15.3 (12.6 to 18.2) |
+| **Qwen3.5 4B** | 58% | 37% | 25.4 (22.5 to 28.4) | 15.6 (13.3 to 18.1) |
+| **Gemma 4 E2B** | 52% | 33% | 21.9 (19.1 to 24.7) | 14.3 (12.0 to 16.6) |
 | **Llama 3.2 3B** | 51% | 43% | 21.2 (18.7 to 23.9) | 16.9 (14.5 to 19.4) |
 | **LFM3 1.7B** | 60% | 56% | 24.3 (21.6 to 27.2) | 23.1 (20.4 to 25.8) |
 | *Script: biggest capture that the extra line calls safe* |  | 22% |  | 10.1 (8.6 to 11.6) |
