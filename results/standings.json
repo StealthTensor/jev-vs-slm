@@ -13,12 +13,12 @@
  {
   "opponent": "LFM3 1.7B",
   "style": "described",
-  "games": 5,
+  "games": 6,
   "jev_wins": 0,
-  "draws": 5,
+  "draws": 6,
   "jev_losses": 0,
-  "jev_blunders": 10.6,
-  "opponent_blunders": 8.5,
+  "jev_blunders": 11.4,
+  "opponent_blunders": 9.6,
   "judged": 0
  },
  {

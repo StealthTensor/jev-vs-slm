@@ -15,6 +15,21 @@
   "tokens_written": 0.0
  },
  {
+  "player": "jev_latest_free-facts",
+  "positions": 200,
+  "complete": true,
+  "loss": 8.97,
+  "low": 7.44,
+  "high": 10.54,
+  "best_move": 27.0,
+  "blunders": 22.5,
+  "illegal": 0.0,
+  "rambled": 0.0,
+  "median_ms": 402,
+  "tokens_read": 1588.4,
+  "tokens_written": 0.0
+ },
+ {
   "player": "careful",
   "positions": 200,
   "complete": true,
@@ -133,6 +148,21 @@
   "median_ms": 440,
   "tokens_read": 1407.9,
   "tokens_written": 9.3
+ },
+ {
+  "player": "jev_latest_free-described",
+  "positions": 200,
+  "complete": true,
+  "loss": 23.12,
+  "low": 20.07,
+  "high": 26.06,
+  "best_move": 18.0,
+  "blunders": 52.5,
+  "illegal": 0.0,
+  "rambled": 0.0,
+  "median_ms": 406,
+  "tokens_read": 1309.8,
+  "tokens_written": 0.0
  },
  {
   "player": "jev-described",

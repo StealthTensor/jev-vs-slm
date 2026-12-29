@@ -42,20 +42,31 @@ def lost(row: dict[str, Any] | None) -> str:
     return "" if row is None else f"{row['loss']:.1f} ({row['low']:.1f} to {row['high']:.1f})"
 
 
+def older_note(name: str, plain: dict[str, Any], extra: dict[str, Any]) -> str:
+    """One sentence about a Jev version that can't be finished, so it gets no row"""
+    return (f"{name}, tried first, scored {percent({**plain, 'complete': True})} with the plain question and "
+            f"{percent({**extra, 'complete': True})} with one more line. Its free quota ran out with {extra['positions']} of the "
+            f"{plain['positions']} positions scored with one more line.")
+
+
 def score_table(rows: list[dict[str, Any]]) -> str:
     scores = {row["player"]: row for row in rows}
+    versions = jev_names(scores)
+    finished = {key: name for key, name in versions.items() if scores[f"{key}-described"]["complete"] and scores[f"{key}-facts"]["complete"]}
     lines = [
         "| Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | Winning chance lost, one more line |",
         "|---|---:|---:|---:|---:|",
     ]
-    for key, name in {**jev_names(scores), **SMALL}.items():
+    for key, name in {**finished, **SMALL}.items():
         plain, extra = scores.get(f"{key}-described"), scores.get(f"{key}-facts")
         lines.append(f"| **{name}** | {percent(plain)} | {percent(extra)} | {lost(plain)} | {lost(extra)} |")
     for key, name in SCRIPTS.items():
         cells = (scores[key], None) if key != "careful" else (None, scores[key])
         lines.append(f"| {name} | {percent(cells[0])} | {percent(cells[1])} | {lost(cells[0])} | {lost(cells[1])} |")
-    is_partial = any(not row["complete"] for row in rows)
-    return "\n".join(lines) + ("\n\nRows that name fewer than 200 positions are still being scored." if is_partial else "")
+    notes = [older_note(name, scores[f"{key}-described"], scores[f"{key}-facts"]) for key, name in versions.items() if key not in finished]
+    if any(not row["complete"] for row in rows if not row["player"].startswith("jev")):
+        notes = [*notes, "Rows that name fewer than 200 positions are still being scored."]
+    return "\n".join(["\n".join(lines), *(f"\n{note}" for note in notes)])
 
 
 def was_winning(game: dict[str, Any]) -> bool:

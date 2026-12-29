@@ -36,7 +36,7 @@ Stockfish says how much winning chance each move throws away compared with the b
 <!-- scores -->
 | Player | Blunders, plain | Blunders, one more line | Winning chance lost per move, plain | Winning chance lost, one more line |
 |---|---:|---:|---:|---:|
-| **Jev 1.13** | 54% | 23% (136 positions) | 23.7 (20.6 to 26.6) | 9.0 (7.1 to 11.0) |
+| **Jev (latest)** | 53% | 23% | 23.1 (20.1 to 26.1) | 9.0 (7.4 to 10.5) |
 | **Qwen3.5 4B** | 58% | 37% | 25.4 (22.5 to 28.4) | 15.6 (13.3 to 18.1) |
 | **Gemma 4 E2B** | 52% | 33% | 21.9 (19.1 to 24.7) | 14.3 (12.0 to 16.6) |
 | **Llama 3.2 3B** | 51% | 43% | 21.2 (18.7 to 23.9) | 16.9 (14.5 to 19.4) |
@@ -45,7 +45,7 @@ Stockfish says how much winning chance each move throws away compared with the b
 | *Script: biggest capture* | 51% |  | 21.9 (19.3 to 24.6) |  |
 | *Random moves* | 59% |  | 24.1 (22.3 to 25.9) |  |
 
-Rows that name fewer than 200 positions are still being scored.
+Jev 1.13, tried first, scored 54% with the plain question and 23% with one more line. Its free quota ran out with 136 of the 200 positions scored with one more line.
 <!-- /scores -->
 
 ### Matches
@@ -58,10 +58,10 @@ Each small model plays both colours from the same three openings, with the plain
 | Qwen3.5 4B | 6 | 1 | 5 | 0 |
 | Gemma 4 E2B | 6 | 0 | 5 | 1 |
 | Llama 3.2 3B | 6 | 3 | 3 | 0 |
-| LFM3 1.7B | 5 | 0 | 5 | 0 |
-| **All** | **23** | **4** | **18** | **1** |
+| LFM3 1.7B | 6 | 0 | 6 | 0 |
+| **All** | **24** | **4** | **19** | **1** |
 
-Jev played as `jev-latest:free`. 1 of the 24 games still has to be played. 17 of the 18 draws were the same position three times. In 9 of those, Jev had at least an 85% chance of winning when it started going in circles. Nobody had told either side that it was repeating moves.
+Jev played as `jev-latest:free`. 18 of the 19 draws were the same position three times. In 10 of those, Jev had at least an 85% chance of winning when it started going in circles. Nobody had told either side that it was repeating moves.
 <!-- /matches -->
 
 ## How it works
