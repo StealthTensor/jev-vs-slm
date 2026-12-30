@@ -7,6 +7,8 @@
 <p align="center"><img src="docs/img/demo.gif" alt="Jev plays White against Qwen3.5 4B, takes its queen and checkmates it on move 9" width="400"></p>
 <p align="center"><sub>A real game. The percentages are Jev's, the quotes are Qwen's own.</sub></p>
 
+This is part 1. In [part 2](https://github.com/StealthTensor/beat-jev) I trained a small chess model of my own in one night, and it won 12 of 12 games against Jev.
+
 ## The short version
 
 - **On its own, nobody here is good at chess.** Told only what each move does, Jev and all four small models blunder on more than half their moves. Random moves do about the same.
@@ -96,17 +98,24 @@ I am not the first to put Jev in front of a chessboard. [eriestra/jev-chess](htt
 
 ## Run it
 
-You need Linux on x86-64, [uv](https://docs.astral.sh/uv/) and about 9 GB of disk. It was built on a laptop with a 6 GB graphics card. Filming also needs ffmpeg.
+To watch the 24 saved games you only need [uv](https://docs.astral.sh/uv/). No models, no key:
 
 ```bash
 git clone https://github.com/StealthTensor/jev-vs-slm && cd jev-vs-slm
-scripts/setup.sh              # once: llama.cpp, Stockfish and the four small models
 uv run python server.py       # then open http://127.0.0.1:8123
 ```
 
-The page replays the saved games, runs live matches, and lets you play against Jev. What the small models say is their own trash talk, left as written except for one insult that was removed. The saved games also work without `setup.sh`.
+What the small models say is their own trash talk, left as written except for one insult that was removed.
 
 <p align="center"><img src="docs/img/page.png" alt="The page: Jev's percentages on the left, the board in the middle, the small model's words on the right" width="820"></p>
+
+The page also runs live matches and lets you play against Jev. Live matches need Linux on x86-64 and the small models, about 9 GB:
+
+```bash
+scripts/setup.sh              # once: llama.cpp, Stockfish and the four small models
+```
+
+I built it on a laptop with a 6 GB graphics card. Filming a game also needs ffmpeg.
 
 Jev works without a key on a free service with a small quota. Settings are read from the environment:
 
